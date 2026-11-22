@@ -18,9 +18,9 @@ An integrated intelligence layer that joins port-call records from three Brazili
 |---|---|
 | Port calls (berthing events) | 30,972 |
 | Unique vessels (distinct IMO numbers) | 8,506 |
-| DWT coverage after enrichment | 99.13% |
-| Estimated at-berth CO₂ (auxiliary engines, OPS-avoidable) | 411,788 t |
-| Average CO₂ per call | 13.45 t |
+| DWT coverage after enrichment | 99.15% |
+| Estimated at-berth CO₂ (auxiliary engines, OPS-avoidable) | 410,905 t |
+| Average CO₂ per call | 13.42 t |
 | Brazilian fleet also present in the EU MRV 2024 file | 4,407 vessels (51.8%) |
 | Of which subject to the EU ETS | 3,821 vessels, 12.85 Mt ETS-scoped CO₂, €1.03 bn at full obligation |
 
