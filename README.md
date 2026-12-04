@@ -2,7 +2,7 @@
 
 **IMO-based port-call, fleet and at-berth emissions analytics for Brazilian ports: 30,972 port calls, 8,506 vessels, 2019 to 2025, benchmarked against the EU MRV fleet**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21144511.svg)](https://doi.org/10.5281/zenodo.21144511)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21144510.svg)](https://doi.org/10.5281/zenodo.21144510)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Static site](https://img.shields.io/badge/Site-static%2C%20no%20backend-2ea44f)](index.html)
 
@@ -22,7 +22,7 @@ An integrated intelligence layer that joins port-call records from three Brazili
 | Estimated at-berth CO₂ (auxiliary engines, OPS-avoidable) | 411,788 t |
 | Average CO₂ per call | 13.45 t |
 | Brazilian fleet also present in the EU MRV 2024 file | 4,407 vessels (51.8%) |
-| Of which subject to the EU ETS | 3,821 vessels, 12.85 Mt ETS-scoped CO₂, €1.03 bn at full obligation |
+| Of which subject to the EU ETS | 3,821 vessels, 12.85 Mt ETS-scoped CO₂, €1.08 bn at full obligation |
 
 Data status (July 2026): three of twenty ports, from local port bases, while the ANTAQ national base was under maintenance. The remaining ports enter when the national extract is available again.
 
@@ -51,7 +51,7 @@ The interface is bilingual (English and Portuguese, toggle in the header).
 - At-berth CO₂ follows the activity-based approach of the IMO Fourth GHG Study (2020): auxiliary-engine power by size class × load factor × hours at berth × SFOC × carbon factor. Boilers are excluded, so the figure is the OPS-avoidable share. The same method is packaged in [maritimeco2](https://github.com/darlianecunha/maritimeco2).
 - Vessel characteristics were enriched from public sources (DNV Vessel Register, VesselFinder); every field carries provenance in the Data Quality module.
 - The European benchmark joins the Brazilian fleet to the EU MRV 2024 public file by IMO number; medians of CO₂ per nautical mile and per transport work are compared by ship type.
-- EU ETS exposure prices the MRV field "CO₂ to be reported under Directive 2003/87/EC" at €80 per allowance; phase-in 40% (2024), 70% (2025), 100% (2026 onwards).
+- EU ETS exposure prices the MRV field "CO₂ to be reported under Directive 2003/87/EC" at €83.92 per allowance (EEX auction clearing price, 3 December 2026); phase-in 40% (2024), 70% (2025), 100% (2026 onwards).
 
 ## Reproducing
 
@@ -81,7 +81,7 @@ To view: open any HTML file directly in a browser, or `python3 -m http.server`.
 
 Metadata in [`CITATION.cff`](CITATION.cff).
 
-> Cunha, D. R. (2026). *Brazil Vessel Call Intelligence: IMO-based port-call and emissions analytics for Brazilian ports, 2019–2025* (Version 1.0) [Software and dataset]. Zenodo. https://doi.org/10.5281/zenodo.21144511
+> Cunha, D. R. (2026). *Brazil Vessel Call Intelligence: IMO-based port-call and emissions analytics for Brazilian ports, 2019–2025* (Version 1.0.0) [Software and dataset]. Zenodo. https://doi.org/10.5281/zenodo.21144510
 
 ## Author and licence
 
